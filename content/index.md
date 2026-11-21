@@ -27,6 +27,8 @@ aliases:
 13. [[Bölüm 13 - İç Savaş]]
 14. [[Bölüm 14 - Taş Tarikatı]]
 15. [[Bölüm 15 - Dağların Koboldları]]
+16. [[Bölüm 16 - Cüceler ve Kanunsuzlar]]
+17. [[Bölüm 17 - Ejderin Orcları]]
 
 ## Grup
 | Karakter | Oyuncu | Özet |

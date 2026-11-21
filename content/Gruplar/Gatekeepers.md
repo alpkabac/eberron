@@ -19,3 +19,11 @@ Orkların [[Shadow Marches]]'ta ejderha **Vvaraak**'ın öğretisiyle kurduğu d
 
 
 > Kaynak: *Eberron Lore* belgesi.
+
+## Bölüm 17: Komün
+- Ortada dev bir kamp ateşi, çevresinde taş bir çember ve deri çadırlar var. Burada sadece ork ve yarı-orklar yaşıyor.
+- Tepede gökyüzüne bakan **siyah bir ejderha heykeli** var; ayin alanı. Kurumuş göl yatağında da siyah bir **monolit** duruyor.
+- Toplum eşitlikçi; söz en bilge druidde. Şu an bu [[Tazgut]].
+- Savaşçı bir toplum değiller, ama doğanın öfkesini kullanabiliyorlar ([[Doğanın Öfkesi İksiri]]). Yıllarca yetkililere karşı direnmişler ve kamu yararına çalışıyorlar.
+- Çadır süsleri büyülü; örneğin Protection from Evil.
+- Ataları [[Vrandan]]. Bolluk ve bereket ayinleri yapıyorlar.

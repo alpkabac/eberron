@@ -35,3 +35,6 @@ Grubu Variska'ya götürdü. Herkese birer [[Boomstick]] verdi ve ocaktaki kırm
 - Zaten [[Quickstone]]'a gitmeyi düşünüyordu: "Dışarıda neler olduğunu görmem lazım."
 - Kaçışta çantalarla dolu. Sözleri: *"Halkımızın hikayesi burada bitmedi. Bir gün geri döneceğiz ve o gün burası artık korkunun yönettiği bir yer olmayacak."*
 - Quickstone'a [[Şerif]]'in tribex'inde gidiyor.
+
+## Bölüm 16
+Quickstone'da belediye binasının üst katına yerleştirildi. Kendisi ve klanı [[Yargıç Facet]] ile görüşecek. Şerif, tutukluk yapan silahını ona baktırmak istiyor.

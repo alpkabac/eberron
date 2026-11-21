@@ -53,3 +53,19 @@ Grila'nın cesedini aradı. Dhakaan sikkesini okudu. Heat Metal yedi, tabancası
 - [[Altı Heykel Bilmecesi]]'nin ilk aşamasını çözdü: Ateş, El, Çekiç, Göz, Taç, Zincir. Ekstra Inspiration kazandı.
 - [[Kalidor]]'un atölyesinde 6 kurşun döktü.
 - Kobold mültecilere önce "Bize ne?" dedi, sonra Quickstone'a gelmelerini önerdi. Kalidor onun tribex'inde.
+
+## Bölüm 16
+- İkinci [[Altın Anahtar]]'ı aldı: [[Öbür Dünya Kumarhanesi]] görevi.
+- [[Binbaşı İrlaşan]]'a haber vermek için Sivis taşı ve kitap şifresi kullanacak.
+- 8 kurşun döktü. [[Graska]]'nın kafası ofisinde bir yağ fıçısında.
+- Dhakaan sikkesini, heykelciği ve taşları satması için [[Logan Hull]]'a verdi.
+- Pusuda iki okçuyu öldürdü ve Tilmarra'nın atını vurup onu yere düşürdü.
+- **[[Asitli Arcane Blaster]]** artık onda. Eski silahı sık sık tutukluk yapıyor; Kalidor'a baktırmak istiyor.
+- Tilmarra'nın salıverilmesine karşıydı.
+- Bir seviye sonra prestige class alacak.
+
+## Bölüm 17
+- Tilmarra'nın atını Handle Animal ile evcilleştirdi.
+- Warforged Titan'ın son anlarındaki itaat ve öfke hissini sezdi ve kimseye söylemedi.
+- Görüde bir hobgoblin olarak görünüyordu. İki Arcane Blaster'ı da tutukluk yaptı.
+- Kalidor'u ve "adamı" yanında getirmediğine pişman.

@@ -16,3 +16,6 @@ Quickstone'un kuzeydoğusunda. "Tribex kasabası" diye de biliniyor.
 
 
 > Kaynak: *Eberron Lore* belgesi.
+
+## Bölüm 16
+Quickstone'un kuzeydoğusunda, 4 gün uzaklıkta; tren yolu yok. Yol üstünde [[Beyaz Boynuz Ormanı]] var. Şehirde [[Öbür Dünya Kumarhanesi]] ve bir **süt barı** ([[Verity Kai]]) bulunuyor. Grup oraya yola çıktı.

@@ -48,3 +48,15 @@ Hayalet atları buldu, Chaos Bolt'la iki zombi indirdi ve Mage Armor kullandı. 
 - Bilmecede yanlış dizilimi yerleştirince diz çöküp donup kaldı.
 - Davulun Dhakaan döneminden kaldığını anladı ([[Dhakaan Davulu]]).
 - **[[Bayeşk Hançer]] artık onda.** Tapınakta hançeri taşıyacak kişi olarak zaten o seçilmişti.
+
+## Bölüm 16
+- [[Bayeşk Hançer]] (+2, +2d6 aberration) artık silahı.
+- [[Kurt Kafatası Miğfer]]'in Feather Fall özelliği ortaya çıktı; 12 tüy topladı.
+- Daff'tan bir iksir çaldı, yakalandı ve geri koydu.
+- Pusuda -4 HP'ye düştü. Tilmarra'yı gizlice takip etmeye çalıştı, başaramadı.
+
+## Bölüm 17
+- Görüde bir goblin olarak görünüyordu.
+- Magic Missile ile eldivenini kullandı. Maximize Scorching Ray ile 24 hasar verip bir Dolgaunt'u yaktı.
+- Orklardan Durkala'ların nerede olduğunu öğrendi: Droaam'ın içleri, Cazhaak Draal ve Great Crag. Kaynak olarak Graywall önerildi.
+- [[Briar]] onun peşine takıldı: "Küçük adamı sevdim."

@@ -19,3 +19,6 @@ Kırmızı pullu, zırhlı bir kobold kadın. Grubu şüpheyle ama işbirliğine
 - Grubu teşekkür edip konuk etti. Aramha kutlamalarını iptal etti.
 - Kalmanın güvenli olup olmadığını tartışıyordu: "O kadın geri gelip intikam alabilir." Klan bu mağaralarda 200-300 yıldır yaşıyordu.
 - Gece [[Diorit]] saldırınca mağaraları boşalttı. Önce [[Droaam]]'a gitmeyi düşündü, sonra yaklaşık 30 kobold'la birlikte geçici olarak [[Quickstone]]'a gitmeyi kabul etti.
+
+## Bölüm 16
+Klanı Quickstone'da [[Taşka]]'nın yanındaki harabelerin yamacına yerleşti. [[Yargıç Facet]] ile görüşecek.

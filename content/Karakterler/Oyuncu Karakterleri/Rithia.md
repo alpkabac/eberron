@@ -53,3 +53,14 @@ Jelatin küpü Ear-Piercing Scream ile öldürdü. Boomstick'i ocaktaki variller
 - Bilmecede ilk yanlış denemede diz çöküp donup kaldı. Bardic Knowledge ile bilmecenin temasını ("itaat mi, yaratmak mı") buldu.
 - Zarla [[Kırık Ayna Yüzük]]'ü kazandı.
 - [[Kalidor]]'la flörtleşti.
+
+## Bölüm 16
+- [[Dhakaan Davulu]] ve [[Kırık Ayna Yüzük]] onda.
+- [[Summer]] 73 altınını çaldı.
+- **[[Crown]]'dan istifa etti** ([[Trien]] ve [[Logan Hull]] yüzünden).
+- Geçmişi: Annesi babası onu bıraktı. "Cücü" yani **[[Duruna]]** onu büyüttü ve sirkte müzik öğretti. Savaşta ondan ayrıldı.
+- [[Tilmarra Greensparrow]]'u bilgi karşılığında serbest bıraktırdı. Duruna'nın savaş suçlusu olduğunu ve muhtemelen bir Kundarak hapishanesinde olduğunu öğrendi.
+- Pusuda -4 HP'ye düştü, Resnak'ı Cure Light Wounds ile kaldırdı.
+
+## Bölüm 17
+Pusudan sonra Cure Light Wounds ile Şerif'i ve tribex'i iyileştirdi. Ritüel görüsüne katılmadı.

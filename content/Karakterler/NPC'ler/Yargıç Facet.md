@@ -23,3 +23,9 @@ aliases:
 - Boşalan evler sıradaki ailelere gidiyor: [[Kont Thavius ir'Blis]], [[Grizzlies]]'e toprak sözü vermiş.
 
 Irk: [[Warforged]]. Görevi ve yetkileri için bkz. [[Quickstone Kanunu]].
+
+## Bölüm 16
+- [[Hiradan]]'ın [[Beyaz Boynuz Ormanı]]'ndaki komünde olduğunu öğrendi.
+- Kobold mültecileri [[Taşka]]'nın çadırıyla [[Soldorak Malikanesi]] arasındaki harabelerin yamacına yerleştirdi. Variska ve Kalidor ile görüşecek.
+- Orien işini üstlendi: "Ses çıkarırlarsa oyalarım."
+- [[Kiara]]'ya [[Octavio]]'nun evini verdi ve haftalık maaşları ödedi.

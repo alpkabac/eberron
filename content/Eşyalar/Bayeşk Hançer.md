@@ -25,3 +25,6 @@ Graska'nın ritüel odasında, diz çökmüş yedinci kobold heykelinin elleri a
 
 ## Bölüm 15: Bulundu!
 Grup [[Altı Heykel Bilmecesi]]'ni çözdü. Heykeller "Taşa boyun eğme!" diye yankılanıp parçalandı ve hançer yere düştü. **Hançer artık [[Resnak Clasford|Resnak]]'ta.**
+
+## Bölüm 16: Identify
+[[Bayeşk Balta]] ile aynı özellikler: **+2 dagger**, aberration ve daelkyr'lara karşı **+2d6**. Resnak'ın silahı oldu. Şerif, [[Yargıç Facet]]'e hançerin kendi muhafazasında olduğunu söyledi.

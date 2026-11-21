@@ -19,3 +19,7 @@ tags:
 - [[Orlask]] hakkında halkının bildiklerini anlattı.
 - Medusaların anavatanı [[Cazhaak Draal]] eskiden bir Dhakaan harabesiymiş. Kehanetteki kılıç orada olabilir. Taşka oraya adam gönderiyor, gerekirse Kraliçe [[Sheshka]] ile konuşacak.
 - "Dikkatli olun." [[Komazdal Klanı]] avcı bir klan.
+
+## Bölüm 16
+- [[Komazdal Klanı]] mültecileri onun çadırının yakınındaki harabelere yerleştirildi. Droaam elçisi olarak onlara yol göstermesi bekleniyor.
+- [[Ashara]] onunla [[Cazhaak Draal]]'dan gelecek bayeşk uzun kılıcının işini hallediyor.

@@ -40,3 +40,14 @@ Tuzak tespiti yaptı. Jelatin küpe Flaming Sphere attı. Dev yarasalara Animal 
 - [[Zorn]]'u ve toprak elementallerini Graska'nın etrafına çağırdı. Graska hepsini bir büyüyle dağıttı.
 - Hail of Stone ile ilk kez fiziksel hasar verdi. Graska'ya Slow attı.
 - Patlamadan kurtulmak için bir Hero Inspiration harcadı.
+
+## Bölüm 16
+Quickstone'da kaldı. [[Taşka]] ile [[Cazhaak Draal]]'dan gelecek bayeşk uzun kılıcının işini hallediyor. Grupla [[Beyaz Boynuz Ormanı]]'nda ya da [[Shavalant]]'ta buluşacak.
+
+## Bölüm 17
+- [[Bayeşk Orak]] artık onda. Ritüel görüsünde ayı formundayken yaralı [[Vrandan]]'ı monolite taşıdı.
+- Görüde Gatekeeper pelerinli bir ork olarak görünüyordu.
+- Bear's Endurance yaptı ve kara ayıya dönüştü. Ağır yaralandı.
+- Kurda dönüşüp [[Briar]] ile konuştu ve ona yardım edeceğine söz verdi.
+- History zarıyla [[Durkala]]'ların izini buldu: eskiden Droaam Dhakaan topraklarıydı.
+- Tilmarra'nın salıverilmesine kızdı.

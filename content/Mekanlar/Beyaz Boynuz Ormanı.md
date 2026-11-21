@@ -14,3 +14,10 @@ Ormanın adı *Whitehorn Wood*. Shavalant'ın kuruluş yıllarında ağaç kesen
 
 
 > Kaynak: *Eberron Lore* belgesi.
+
+## Bölüm 16
+[[Shavalant]] yolunun üstünde, Quickstone'dan 3 gün uzaklıkta. [[Hiradan]] buradaki Gatekeeper komününde.
+
+## Bölüm 17
+- Ormanın girişinde [[Gatekeepers]] komünü var: kamp ateşi, çadırlar ve siyah ejderha heykeli.
+- Yerleşkenin aşağısında, Silver Lake'in kurumuş bir kolunda **siyah bir monolit** duruyor. [[Hiradan]]'ın ritüel yeri burası.

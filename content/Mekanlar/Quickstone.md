@@ -65,3 +65,6 @@ Breland'ın batı sınırında, "dünyanın bilinen ucundaki" bir maden kasabas�
 
 ## Bölüm 15
 Yaklaşık 30 [[Komazdal Klanı|Komazdal]] kobold'u mülteci olarak geliyor; [[Kalidor]] da aralarında. Kalmalarına [[Yargıç Facet]] karar verecek. Grup, [[Graska]]'nın kafasını kasabanın girişine asmayı düşünüyor. DM: "Quickstone'da sizi bir anahtar bekliyor olacak."
+
+## Bölüm 16
+Grup Sypheros 20'de döndü. Kobold mülteciler harabelere yerleşti. [[Grizzlies]] [[Aramha]] şenliğinden hoşnut değil. Quickstone'da bir banka var.

@@ -6,7 +6,7 @@ tags:
 
 # Bölüm 15 - Dağların Koboldları
 
-> [YouTube'da izle](https://www.youtube.com/watch?v=ADv8FlNfQ1k) · Önceki: [[Bölüm 14 - Taş Tarikatı]]
+> [YouTube'da izle](https://www.youtube.com/watch?v=ADv8FlNfQ1k) · Önceki: [[Bölüm 14 - Taş Tarikatı]] · Sonraki: [[Bölüm 16 - Cüceler ve Kanunsuzlar]]
 
 **Tarih:** Sypheros 15-16 gecesi → Quickstone yolu · **Mekan:** [[Komazdal Klanı|Komazdal]] mağaraları, [[Skomas Vadisi]]
 

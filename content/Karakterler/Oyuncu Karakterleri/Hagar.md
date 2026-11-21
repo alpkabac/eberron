@@ -30,3 +30,6 @@ Yarasa salonuna sonradan dalıp bir dev yarasayı asitle öldürdü. Graska döv
 
 ## Bölüm 15
 Ritüel odasındaki Draconic yazıları çevirdi. Önce şaka yaptı: "Quickstone'dan gelen aptal şerif bu odaya giremez." Kaçış gecesi ortalıkta yoktu.
+
+## Bölüm 17
+Ashara ile Beyaz Boynuz'un girişinde grubu bekledi. Ritüel görüsüne giremedi.

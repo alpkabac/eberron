@@ -16,3 +16,6 @@ Eski bir [[Dhakaan İmparatorluğu|Dhakaan]] şehri. Medusalar adaleti daha sofi
 
 
 > Kaynak: *Eberron Lore* belgesi.
+
+## Bölüm 17
+Bayeşk uzun kılıç için izin alındı. Kılıç 6-7 kişilik bir muhafız birliğiyle Quickstone'a gönderildi.

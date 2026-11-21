@@ -21,3 +21,7 @@ Droaam'daki adı **Griduvar**. [[Droaam]]'ın Breland sınırına en yakın şeh
 
 
 > Kaynak: *Eberron Lore* belgesi.
+
+## Bölüm 17
+- [[Durkala]]'lar ve kayıp gladius hakkında bilgi alınabilecek en iyi yer olabilir.
+- [[Kiara]]'nın geçmişi: Burada bir handa birinin ona uzattığı, [[Doğanın Öfkesi İksiri]] gibi kokan bir içki onu arenaya ve kontrolsüz öfkeye sürüklemiş olabilir.

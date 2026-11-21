@@ -91,3 +91,26 @@ tags:
 - [x] Hançer bulundu: [[Bayeşk Hançer]] Resnak'ta.
 - [x] Graska öldü.
 - [x] Altı heykel bir büyülü kilitti ([[Altı Heykel Bilmecesi]]).
+
+## Bölüm 16'da eklenenler
+- [ ] [[Öbür Dünya Kumarhanesi]]'nden alınacak **heykelcik** ne? [[Verity Kai]] kim?
+- [ ] Kumarhanedeki turnuva ne zaman, ödülü ne?
+- [ ] İrlaşan "artık yalnız çalışmıyorsun" diyor. Grubu ona anlatmalı mı?
+- [ ] Ardev şerifinin müze soruşturması ve [[Halamar Ailesi]]'nin tepkisi ne olacak?
+- [ ] **[[Duruna]]** hangi Kundarak hapishanesinde? Lord Connorry kim, Duruna'nın suçu ne?
+- [ ] [[Tilmarra Greensparrow]]'un büyülü şapkası ne yapıyor? Tekrar karşılaşacak mıyız?
+- [ ] Kiara'nın gözü için 2500 altın bulunabilecek mi?
+- [ ] Cazhaak Draal'dan gelecek bayeşk uzun kılıcı ([[Ashara]] / [[Taşka]]).
+- [x] İkinci anahtar geldi.
+- [x] Bayeşk balta ve hançer identify edildi.
+
+## Bölüm 17'de eklenenler
+- [ ] **Gladius** nerede? [[Durkala]]'lar, Droaam'ın içleri ya da [[Graywall]]?
+- [ ] Minotorların baltası neden mühür odasındaydı?
+- [ ] [[Briar]] gerçekten bir elf mi, yoksa bir fey mi? Kim onu bu forma soktu? Aradığı arkadaş kim?
+- [ ] Graywall'da Kiara'ya iksiri kim içirdi ve neden?
+- [ ] Orlask Kiara'yı izliyor. Bu ne anlama geliyor?
+- [ ] [[Vrandan]] ve siyah ejderha heykeli: Vvaraak ile bir bağ var mı?
+- [ ] Şerif'in titan cesedinde hissettiği "itaat ve öfke" ne demek?
+- [x] Orak bulundu ([[Bayeşk Orak]]).
+- [x] Mühür nasıl yenilenir: beş silah ve Hiradan'ın ritüeli.

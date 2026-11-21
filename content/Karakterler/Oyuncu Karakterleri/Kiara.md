@@ -53,3 +53,16 @@ Barbar kobold'u öldürdü. Kanayan bir yara aldı ve Daff'ın iksirini içti (z
 - [[Altı Heykel Bilmecesi]]'nin ikinci aşamasını çözdü: yaratan ile hükmedenin yerini değiştirdi. Ekstra Inspiration kazandı.
 - Regenerate 7. seviye büyü olduğundan gözü şimdilik geri gelmiyor. [[Kalidor]] yapay göz deneyecek. Şimdilik [[Karakon]]'un verdiği **göz bandını** takıyor.
 - Komazdal mültecilerini Quickstone'a götürmeyi savundu.
+
+## Bölüm 16
+- [[Yargıç Facet]] ona **[[Octavio]]'nun evini** verdi. Kiara ailesini ve [[Alvin]]'i oraya taşıdı.
+- [[Daff d'Jorasco|Daff]]'a göre gözü bir Regenerate parşömeniyle **2500 altına** geri gelebilir.
+- 2 [[Daff'ın Sarı İksiri]] aldı ve yeni bir göz bandı taktı.
+- [[Tilmarra Greensparrow]]'u Grapple ile yakaladı, sonra Rithia'nın isteğiyle ellerini çözdü. Posterini sakladı.
+- Shift olup Blind Sense kullandı ve bir okçuyu öldürdü.
+
+## Bölüm 17
+- Görüde bir bugbear olarak savaştı ve bayeşk baltayla birçok [[Dolgrim]] ve bir [[Dolgaunt]] öldürdü. Gökten kızıl bir yıldırım çaktı ve **[[Orlask]]'ın onu izlediğini hissetti**.
+- [[Doğanın Öfkesi İksiri]]'nin kokusu ona **[[Graywall]]**'u hatırlattı: Biri bir handa ona bir içki uzatmıştı ("Sadece biraz cesaret verecek"). Arenadaki kontrolsüz öfkesinin sadece kendi suçu olmadığını anladı.
+- Ejderhanın kavliyle [[Tazgut]]'a evlenme teklif etti. Cevap: "Görev başarılı olursa konuşuruz."
+- [[Hiradan]] ile özel konuştu.

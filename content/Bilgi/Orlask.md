@@ -24,3 +24,8 @@ Eberron kaynaklarındaki adıyla **Orlassk**: "Taşın Efendisi" diye bilinen [[
 
 ## Bölüm 15
 [[Graska]]'nın son sözleri: *"Taşın merhameti yok, taş sadece hatırlar. Orlask hakikattir."* [[Diorit]]'in kültünün ardında Orlask var gibi görünüyor.
+
+## Bölüm 17
+- [[Tazgut]]'a göre taşla et arasındaki çizgiyi bulanıklaştıran güçlü bir daelkyr lordu: eti taşa, taşı ete çeviriyor ve taşa hayat veriyor.
+- Hiradan'a göre hapishanesinin birçok kilidi var. Quickstone bunlardan biri.
+- [[Vrandan]]'ın görüsünde Kiara bir [[Dolgaunt]]'u öldürünce kızıl bir yıldırım çaktı. Kiara, Orlask'ın onu izlediğini hissetti.
