@@ -69,3 +69,13 @@ Grila'nın cesedini aradı. Dhakaan sikkesini okudu. Heat Metal yedi, tabancası
 - Warforged Titan'ın son anlarındaki itaat ve öfke hissini sezdi ve kimseye söylemedi.
 - Görüde bir hobgoblin olarak görünüyordu. İki Arcane Blaster'ı da tutukluk yaptı.
 - Kalidor'u ve "adamı" yanında getirmediğine pişman.
+
+## Bölüm 18
+- Verity'nin 200 altınını taşıyor. Grubun kumarhanedeki "yatırımcısı" ve Quentin'i ofisinden çıkaracak kişi.
+- Kiara'yı izleyen halfling'i fark etti.
+- Sahte adı "Rypel".
+
+## Bölüm 19
+- Quentin'i Quickstone yatırımıyla oyaladı, ama ofisinden çıkaramadı.
+- Üç Ejderha Bahsi'nde ilk elde 7 altın kaybetti, ikinci elde **hile yaptı**.
+- [[Wumpus]] cüceyi bıçaklayınca masayı onun üstüne devirdi.

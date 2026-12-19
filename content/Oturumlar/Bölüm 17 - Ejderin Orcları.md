@@ -6,7 +6,7 @@ tags:
 
 # Bölüm 17 - Ejderin Orcları
 
-> [YouTube'da izle](https://www.youtube.com/watch?v=ISgN1jREiH8) · Önceki: [[Bölüm 16 - Cüceler ve Kanunsuzlar]]
+> [YouTube'da izle](https://www.youtube.com/watch?v=ISgN1jREiH8) · Önceki: [[Bölüm 16 - Cüceler ve Kanunsuzlar]] · Sonraki: [[Bölüm 18 - Öbür Dünya]]
 
 **Tarih:** Sypheros 22-23 · **Mekan:** Warforged Titan mezarlığı → [[Beyaz Boynuz Ormanı]], [[Gatekeepers]] komünü
 

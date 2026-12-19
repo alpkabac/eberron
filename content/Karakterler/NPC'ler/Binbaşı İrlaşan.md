@@ -20,3 +20,6 @@ aliases:
 - Yeni görev: [[Öbür Dünya Kumarhanesi]]. Müttefiki [[Verity Kai]].
 - "Artık yalnız çalışmıyorsun galiba. Bana haber ver."
 - İletişim yolu: [[House Sivis|Sivis]] taşı ve *A'dan Z'ye Sharn Rehberi* ile sayı şifresi.
+
+## Bölüm 18
+[[Verity Kai]] grubun İrlaşan tarafından ona yönlendirildiğini söyledi.

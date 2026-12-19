@@ -20,3 +20,6 @@ tags:
 - Ashara ona yemek hazırladı ve yardım edeceğine söz verdi.
 
 Bkz. [[Bölüm 17 - Ejderin Orcları]].
+
+## Bölüm 18
+Grupla Shavalant'a geldi ve Resnak'ın peşinden ayrılmıyor.

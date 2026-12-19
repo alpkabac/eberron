@@ -35,3 +35,5 @@ tags:
 | Sypheros 20 | Quickstone'a dönüş, ikinci Altın Anahtar, kobold mülteciler harabelere yerleşti, Kiara'ya ev; öğleden sonra Shavalant'a yola çıkış |
 | Sypheros 22 | Warforged Titan mezarlığında Tilmarra Greensparrow pususu ([[Bölüm 16 - Cüceler ve Kanunsuzlar]]) |
 | Sypheros 23 | Beyaz Boynuz: Tazgut, Hiradan'ın ritüeli, Vrandan'ın görüsü, Bayeşk Orak ([[Bölüm 17 - Ejderin Orcları]]) |
+| Sypheros 24 | Shavalant, Verity Kai, Öbür Dünya Kumarhanesi'ne sızma; turnuva finali o gece ([[Bölüm 18 - Öbür Dünya]]) |
+| Sypheros 24, akşam | Güvenlik aynası kırıldı, Wumpus kavgası, Rithia muhafız kılığında Quentin'in ofisinde ([[Bölüm 19 - Fareler ve Aynalar]]) |

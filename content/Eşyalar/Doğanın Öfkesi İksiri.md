@@ -18,3 +18,7 @@ aliases:
 - Kokusu [[Kiara]]'ya [[Graywall]]'da içirilen içkiyi hatırlattı.
 
 Bkz. [[Bölüm 17 - Ejderin Orcları]].
+
+## Bölüm 18
+- Sadece Gatekeeper'lar yapabiliyor. Ama satılmış, çalınmış ya da bir Gatekeeper öldürülerek alınmış olabilir; Halamar gibi bir örgütün eline geçmesi imkansız değil.
+- Kumarhane planında Rithia'da 2, Ashara ve Resnak'ta birer iksir var. Bir bardağa bir iksirin tamamı konmazsa etki etmiyor.

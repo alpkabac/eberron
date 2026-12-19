@@ -114,3 +114,21 @@ tags:
 - [ ] Şerif'in titan cesedinde hissettiği "itaat ve öfke" ne demek?
 - [x] Orak bulundu ([[Bayeşk Orak]]).
 - [x] Mühür nasıl yenilenir: beş silah ve Hiradan'ın ritüeli.
+
+## Bölüm 18'de eklenenler
+- [ ] Rithia'nın rüyasındaki lacivert cübbeli büyücü ve onu kıskanan sarışın oğlan kim? Rithia'nın gerçek ailesi mi?
+- [ ] Rithia'nın Dragonshard'ındaki yanma neyin işareti?
+- [ ] [[Verity Kai]]'nin Breland'la bağı ne? İrlaşan onu neden önemsiyor?
+- [ ] Kumarhanedeki halfling bir Halamar mı? Kiara'yı neden izliyor?
+- [ ] Quentin'in boynuzlu bastonu ve düşen figürler tablosu ne anlama geliyor?
+- [ ] Ashara'nın arcane dahi oğlu kim, nerede?
+- [ ] Sirk kulisindeki Droaam hayvanları ne?
+
+## Bölüm 19'da eklenenler
+- [ ] Quentin'in cebindeki **kart ve anahtar** nereleri açıyor?
+- [ ] Kasaya giren neden "bir daha görülmüyor"? İçeride ne var?
+- [ ] Ofisteki conjuration tablosu ne çağırıyor?
+- [ ] Homurtulu kapının arkasında ne var?
+- [ ] Bir kumarhanede neden hücre var?
+- [ ] [[Wumpus]] gerçekten Halamar mı? Kiara'yı neden izliyordu?
+- [x] Kiara'yı izleyen halfling: [[Wumpus]].

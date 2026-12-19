@@ -25,3 +25,6 @@ aliases:
 - Yaveri, Traşha adında bir yarı-ork kadın.
 
 Bkz. [[Bölüm 17 - Ejderin Orcları]].
+
+## Bölüm 18
+Grubu yolcu etti; yolluk çorba ve 15 ok verdi.

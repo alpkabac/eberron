@@ -60,3 +60,15 @@ Hayalet atları buldu, Chaos Bolt'la iki zombi indirdi ve Mage Armor kullandı. 
 - Magic Missile ile eldivenini kullandı. Maximize Scorching Ray ile 24 hasar verip bir Dolgaunt'u yaktı.
 - Orklardan Durkala'ların nerede olduğunu öğrendi: Droaam'ın içleri, Cazhaak Draal ve Great Crag. Kaynak olarak Graywall önerildi.
 - [[Briar]] onun peşine takıldı: "Küçük adamı sevdim."
+
+## Bölüm 18
+- Shavalant şerifine "şerif yardımcısıyım" diye blöf yaptı.
+- [[Öbür Dünya Kumarhanesi]]'nde **garson "Hemtem"** olarak işe girdi ve personel kartı aldı.
+- Quentin'in ofisinde rapier, boynuzlu baston ve kabartma tabloyu fark etti.
+- Masalardan **14 çip** aşırdı. Detect Magic ile heykelciğin camekanındaki abjuration rünlerini gördü.
+
+## Bölüm 19
+- Quentin'i "yatırımcılar geldi" diye kandırdı. Güvenlik odasını ve personel odasını buldu.
+- Çaldığı çipleri Ashara'ya verdi.
+- Kapılardaki büyünün **Arcane Lock** olduğunu anladı.
+- Eldiveniyle güçlendirdiği Magic Missile ile restorandaki güvenlik aynasını kırdı.

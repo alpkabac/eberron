@@ -66,3 +66,11 @@ Barbar kobold'u öldürdü. Kanayan bir yara aldı ve Daff'ın iksirini içti (z
 - [[Doğanın Öfkesi İksiri]]'nin kokusu ona **[[Graywall]]**'u hatırlattı: Biri bir handa ona bir içki uzatmıştı ("Sadece biraz cesaret verecek"). Arenadaki kontrolsüz öfkesinin sadece kendi suçu olmadığını anladı.
 - Ejderhanın kavliyle [[Tazgut]]'a evlenme teklif etti. Cevap: "Görev başarılı olursa konuşuruz."
 - [[Hiradan]] ile özel konuştu.
+
+## Bölüm 18
+- Kumarhanede Şerif'in koruması rolünde.
+- Turnuva odasında aranan cüce **[[Gilly Kit]]**'i tanıdı. Bir halfling onu izliyordu.
+- "25.000'den fazlası varsa 2.500'ünü gözüm için alalım."
+
+## Bölüm 19
+Şerif'in koruması olarak ofiste ve masada yanındaydı. Onu izleyen halfling'in adı [[Wumpus]].

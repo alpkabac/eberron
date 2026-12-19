@@ -29,6 +29,8 @@ aliases:
 15. [[Bölüm 15 - Dağların Koboldları]]
 16. [[Bölüm 16 - Cüceler ve Kanunsuzlar]]
 17. [[Bölüm 17 - Ejderin Orcları]]
+18. [[Bölüm 18 - Öbür Dünya]]
+19. [[Bölüm 19 - Fareler ve Aynalar]]
 
 ## Grup
 | Karakter | Oyuncu | Özet |

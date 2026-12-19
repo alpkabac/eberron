@@ -51,3 +51,13 @@ Quickstone'da kaldı. [[Taşka]] ile [[Cazhaak Draal]]'dan gelecek bayeşk uzun 
 - Kurda dönüşüp [[Briar]] ile konuştu ve ona yardım edeceğine söz verdi.
 - History zarıyla [[Durkala]]'ların izini buldu: eskiden Droaam Dhakaan topraklarıydı.
 - Tilmarra'nın salıverilmesine kızdı.
+
+## Bölüm 18
+- İlk kez **oğlundan** söz etti: "plansızdı", şimdi büyüdü ve okuyor. Çocukluğundan beri bir arcane dahi ve büyücü. Şu an uzakta.
+- Shavalant'ın beyaz boynuzlu ayı efsanesini anlattı. Şerife Rithia'yı "kızım" diye tanıttı.
+- Soygunda sirk hayvanlarını kudurtacak ve ganimeti su yaratığı formunda nehirden kaçıracak. Savaş eşyalarının olduğu bag of holding onda.
+- Beş altınlık çip aldı.
+
+## Bölüm 19
+- Fare yarışında Sis Dişli ile kazandı, ikinci yarışta kaybetti. Devrilen fare için görevlilere çıkıştı.
+- Sarışın bir cüce kadınla arkadaş oldu ve Nesus Restoran'da yemek yedi.

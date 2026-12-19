@@ -64,3 +64,15 @@ Jelatin küpü Ear-Piercing Scream ile öldürdü. Boomstick'i ocaktaki variller
 
 ## Bölüm 17
 Pusudan sonra Cure Light Wounds ile Şerif'i ve tribex'i iyileştirdi. Ritüel görüsüne katılmadı.
+
+## Bölüm 18
+- **Rüya:** Mor tenli küçük bir tiefling kız olarak lüks bir çocuk odasındaydı. Lacivert ve altın şeritli cübbeli, elli yaşlarında, pos bıyıklı bir insan büyücü illüzyonlarla onu eğlendiriyordu; yaptığı şeker gerçeğe dönüştü. Kapı aralığından 10 yaşlarında sarışın, güzel yüzlü bir insan oğlan onlara nefretle bakıyordu. Sharn'da evlat edinilmeden önceki dönem Rithia'nın hafızasında boş.
+- [[Öbür Dünya Kumarhanesi]]'nde **barmen "Valeri"** olarak işe girdi. Disguise ile mavi tiefling oldu ve "Ruh Tozu" kokteyliyle [[Melankoli]]'yi etkiledi.
+- Personel kartı ve 2 [[Doğanın Öfkesi İksiri]] onda.
+- [[Dragonshard]]'ında bir yanma hissi var.
+
+## Bölüm 19
+- Disguise Self ile maskeli bir **muhafıza** dönüştü ve güvenlik odasına girdi.
+- Detect Magic ile Quentin'in ofisindeki büyülü eşyaları gördü. **Özel kart ve anahtar Quentin'in cebinde.** Bunu henüz gruba anlatamadı.
+- Melankoli, Graywall yalanını anladı.
+- Spot zarı 0 geldi.

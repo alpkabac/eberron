@@ -21,3 +21,6 @@ Ormanın adı *Whitehorn Wood*. Shavalant'ın kuruluş yıllarında ağaç kesen
 ## Bölüm 17
 - Ormanın girişinde [[Gatekeepers]] komünü var: kamp ateşi, çadırlar ve siyah ejderha heykeli.
 - Yerleşkenin aşağısında, Silver Lake'in kurumuş bir kolunda **siyah bir monolit** duruyor. [[Hiradan]]'ın ritüel yeri burası.
+
+## Bölüm 18
+Adını [[Shavalant]] bayrağındaki efsanevi **beyaz boynuzlu ayıdan** alıyor. Gatekeeper'lar gruba 15 ok ve yolluk çorba verdi.

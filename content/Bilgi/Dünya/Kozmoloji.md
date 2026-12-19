@@ -27,3 +27,10 @@ Materyal düzlemin çevresinde, yörüngesinde dönen düzlemler var. Bir düzle
 
 
 > Kaynak: *Eberron Lore* belgesi.
+
+## Bölüm 18: Dolurrh
+- Ölülerin diyarı: sonsuz, gri bir boşluk. Ne ödül ne ceza var.
+- Ruhlar zamanla kim olduklarını unutuyor ve birkaç hafta sonra eski hallerinin soluk bir yansıması olarak kalıyor.
+- Düzlemler takvimdeki belli tarihlerde Eberron'a yaklaşıyor. Bu dönemlerde manifest bölgelerde düzlemin etkileri görülüyor; örneğin ölülerin ruhları.
+- Bu tarihlerde doğan **tiefling'ler** o düzlemin güçlerini ve görünüşünü taşıyabiliyor. [[Verity Kai]] Dolurrh kanı taşıyor.
+- [[Öbür Dünya Kumarhanesi]]'nin teması da Dolurrh.
